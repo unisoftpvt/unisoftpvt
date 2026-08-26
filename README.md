@@ -1,124 +1,97 @@
 # UniSoft Pvt Ltd
 
-## Software & Technology Solutions
+### Software & Technology Solutions
 
-Welcome to **UniSoft Pvt Ltd** — a software and technology company focused on building modern digital solutions for businesses, organizations, and individuals.
+**UniSoft Pvt Ltd** is a software and technology company building modern digital products, custom software, AI-powered solutions, and business automation systems.
 
-🌐 **Website:** https://unisoftpvt.com
-
----
-
-## About UniSoft
-
-**UniSoft Pvt Ltd** provides technology-driven solutions designed to help businesses establish, automate, and grow their digital operations.
-
-We combine **software development, artificial intelligence, automation, digital marketing, and modern web technologies** to create practical and scalable solutions.
-
-Our goal is simple:
-
-> **Build technology that solves real business problems.**
+🌐 **Website:** [unisoftpvt.com](https://unisoftpvt.com)
 
 ---
 
-## Our Services
+## 🚀 What We Build
 
-### 💻 Website Development
+We design and develop technology solutions that help businesses **automate operations, improve productivity, and grow digitally**.
 
-We build modern, responsive, and professional websites for businesses and organizations.
+### 💻 Web & Software Development
 
-* Business websites
-* Corporate websites
-* Landing pages
-* Portfolio websites
-* E-commerce websites
-* Custom web applications
-* Responsive UI/UX
-
-### ⚙️ Software Development
-
-We develop customized software according to specific business requirements.
-
+* Full-stack web applications
 * Business management systems
-* Custom dashboards
-* CRM solutions
-* School/academy management systems
-* Inventory systems
-* Attendance systems
-* Customer portals
-* Admin panels
-* API-based applications
+* SaaS platforms
+* E-commerce solutions
+* Custom dashboards & admin panels
+* CRM & ERP solutions
+* REST APIs & backend systems
 
 ### 🤖 AI & Automation
 
-We help businesses automate repetitive processes and integrate AI into their workflows.
-
-* AI assistants
-* AI chatbots
+* AI-powered applications
+* AI chatbots & assistants
 * AI calling agents
 * WhatsApp automation
-* Customer support automation
-* AI-powered document processing
-* Resume/CV analysis
-* Workflow automation
-* n8n automation
-* API integrations
+* Business workflow automation
+* n8n automation workflows
+* AI document processing
+* AI-powered data analysis
 
-### 📈 Digital Marketing
+### 📈 Digital Solutions
 
-We help businesses increase their online visibility and reach potential customers.
-
-* Search Engine Optimization (SEO)
+* SEO
 * Google Ads
 * Meta Ads
-* Social media marketing
-* Lead generation
-* Marketing automation
-* Conversion optimization
-
-### 🎨 Graphic & Creative Design
-
-Professional visual solutions for businesses and brands.
-
-* Brand identity
-* Social media designs
-* Marketing materials
-* Website graphics
-* Promotional creatives
-* UI/UX design
+* Digital marketing automation
+* Lead generation systems
+* Customer engagement solutions
 
 ---
 
-## Technology
+## 🛠️ Technology Stack
 
-UniSoft works with modern technologies and development tools, including:
+We work with modern technologies across frontend, backend, databases, cloud infrastructure, and AI.
 
-* **JavaScript**
-* **TypeScript**
-* **React**
-* **Next.js**
-* **Node.js**
-* **Express.js**
-* **MongoDB**
-* **Python**
-* **FastAPI**
-* **REST APIs**
-* **AI APIs**
-* **Google Gemini**
-* **Groq**
-* **n8n**
-* **WhatsApp Business API**
-* **Google Sheets API**
-* **Stripe**
-* **Vercel**
-* **Railway**
+**Frontend**
+
+```text
+React • Next.js • JavaScript • TypeScript • HTML • CSS
+```
+
+**Backend**
+
+```text
+Node.js • Express.js • Python • FastAPI
+```
+
+**Database**
+
+```text
+MongoDB • MySQL • PostgreSQL • Google Sheets
+```
+
+**AI & Automation**
+
+```text
+OpenAI • Google Gemini • Groq • n8n
+```
+
+**APIs & Integrations**
+
+```text
+REST APIs • WhatsApp Business API • Stripe
+• Google APIs • Third-party APIs
+```
+
+**Deployment & Infrastructure**
+
+```text
+Vercel • Railway • Cloud Services • GitHub
+```
 
 ---
 
-## Development Approach
+## 🏗️ Development Philosophy
 
-We focus on building solutions that are:
+We believe software should be:
 
-* 🚀 Fast
+* ⚡ Fast
 * 🔒 Secure
 * 📱 Responsive
 * 📈 Scalable
@@ -126,136 +99,83 @@ We focus on building solutions that are:
 * 🤖 Automation-ready
 * 🎯 Business-focused
 
-Our development process typically follows:
+Our approach is centered around solving real-world problems with practical and scalable technology.
+
+---
+
+## 🔥 Areas of Expertise
 
 ```text
-Requirement Analysis
-        ↓
-Planning & Architecture
-        ↓
-UI/UX Design
-        ↓
-Development
-        ↓
-API & System Integration
-        ↓
-Testing & Quality Assurance
-        ↓
-Deployment
-        ↓
-Maintenance & Support
+Web Development
+        │
+        ├── Frontend
+        ├── Backend
+        ├── APIs
+        └── SaaS Applications
+                │
+                ▼
+        AI & Automation
+                │
+        ├── AI Agents
+        ├── Chatbots
+        ├── Voice Agents
+        ├── WhatsApp Automation
+        └── Workflow Automation
+                │
+                ▼
+        Business Solutions
+                │
+        ├── CRM
+        ├── ERP
+        ├── Dashboards
+        ├── Management Systems
+        └── Custom Platforms
 ```
 
 ---
 
-## Our Mission
+## 🌍 Our Goal
 
-Our mission is to make professional technology accessible to businesses of different sizes by delivering reliable software, automation, and digital solutions.
+Our goal is to help businesses transform their ideas and processes into **reliable digital products and automated systems**.
 
-We aim to help our clients:
+We focus on:
 
-* Reduce manual work
-* Improve productivity
-* Automate business processes
-* Reach more customers
-* Improve customer experience
-* Make better use of data
-* Build a stronger digital presence
-
----
-
-## Our Vision
-
-To become a trusted technology partner for businesses by delivering innovative, reliable, and scalable digital solutions.
+* Digital transformation
+* Business process automation
+* AI adoption
+* Custom software development
+* Scalable web platforms
+* API & third-party integrations
 
 ---
 
-## Projects & Solutions
+## 📂 GitHub
 
-UniSoft develops solutions across multiple industries and use cases, including:
+Our GitHub repositories contain projects, experiments, tools, integrations, and reusable solutions developed by the UniSoft team.
 
-* Business management
-* Education
-* E-commerce
-* Marketing
-* Customer support
-* Human resources
-* Attendance management
-* Lead management
-* AI automation
-* Digital media
-* Online services
+> Some repositories may be private or proprietary and are not available for public distribution.
 
 ---
 
-## Why UniSoft?
+## 🤝 Work With Us
 
-### Business-Focused Development
+Have a project, business idea, or process that could be improved with technology?
 
-We don't simply build software. We focus on understanding the business problem first and then designing technology around it.
+We can help turn it into a working digital solution.
 
-### Modern Technology
-
-We use modern frameworks, APIs, cloud platforms, and AI technologies to create future-ready solutions.
-
-### Custom Solutions
-
-Every business has different requirements. Our solutions can be customized according to operational needs.
-
-### Automation First
-
-Wherever repetitive manual work can be automated, we look for opportunities to improve efficiency through automation.
-
-### Long-Term Support
-
-Our relationship with clients doesn't end after deployment. We provide ongoing improvements, maintenance, and technical support.
+🌐 **Website:** https://unisoftpvt.com
 
 ---
 
-## Getting Started
-
-If you are interested in working with UniSoft, contact our team to discuss your requirements.
-
-### What We Can Help With
-
-```text
-Have an idea?
-    ↓
-Discuss your requirements
-    ↓
-Get a technical solution
-    ↓
-Receive project estimation
-    ↓
-Development begins
-    ↓
-Testing & deployment
-    ↓
-Launch & support
-```
-
----
-
-## Contact
+## 📫 Connect With UniSoft
 
 **UniSoft Pvt Ltd**
+Software & Technology Solutions
 
-**Website:** https://unisoftpvt.com
-
-**Email:** Contact us through our official website.
-
----
-
-## License
-
-This repository and its source code are proprietary to **UniSoft Pvt Ltd**, unless otherwise specified.
-
-Unauthorized copying, redistribution, modification, or commercial use of proprietary source code is not permitted.
+🌐 Website: [unisoftpvt.com](https://unisoftpvt.com)
 
 ---
 
-## © UniSoft Pvt Ltd
+### 💡 Innovate. Automate. Grow.
 
-**Software & Technology Solutions**
-
-> **Innovate. Automate. Grow.**
+© 2026 **UniSoft Pvt Ltd**. All rights reserved.
